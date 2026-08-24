@@ -1,8 +1,10 @@
-from typing import Literal
+from typing import Final, Literal
 
 from typing_extensions import NotRequired, ReadOnly, TypedDict
 
 from litellm.types.llms.openai import ChatCompletionCachedContent
+
+GATEWAY_INJECTED_CACHE_METADATA_KEY: Final = "litellm_gateway_injected_cache"
 
 
 class CacheControlMessageInjectionPoint(TypedDict):
